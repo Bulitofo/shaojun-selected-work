@@ -11,6 +11,21 @@
 <h1>The shape of London bike demand</h1>
 <p class="intro">At 8 a.m., London recorded about 2,640 fewer bike rentals per hour on holidays. By noon, holidays averaged 167 more.</p>
 <p>I grouped hourly rentals by clock hour and holiday status. One overall average would hide the shift in timing. The busiest hour on non-holidays was 08:00, while the holiday average peaked at 14:00.</p>
+<figure id="profile" class="rides">
+<figcaption>Average rentals by hour of day</figcaption>
+<div class="key"><span>Other days</span><span>Holidays</span></div>
+<div class="lines">
+ <div class="guide" style="top:0"><span>3,000</span></div>
+ <div class="guide" style="top:33.333%"><span>2,000</span></div>
+ <div class="guide" style="top:66.667%"><span>1,000</span></div>
+ <div class="guide" style="top:100%"><span>0</span></div>
+ <svg role="img" aria-label="Two peaks on other days at eight in the morning and five in the afternoon. Holiday rentals peak at two in the afternoon." viewBox="0 0 100 100" preserveAspectRatio="none">
+  <polyline vector-effect="non-scaling-stroke" points="0.0000,90.3561 4.3478,93.3410 8.6957,95.4713 13.0435,96.8748 17.3913,97.5669 21.7391,96.2831 26.0870,84.1739 30.4348,50.0664 34.7826,1.9612 39.1304,44.0875 43.4783,64.3645 47.8261,61.6925 52.1739,52.3317 56.5217,50.0264 60.8696,51.2664 65.2174,48.0994 69.5652,37.5467 73.9130,4.6143 78.2609,11.2711 82.6087,44.3855 86.9565,64.3612 91.3043,75.0841 95.6522,80.1118 100.0000,85.2324"/>
+  <polyline vector-effect="non-scaling-stroke" points="0.0000,88.4062 4.3478,92.0417 8.6957,94.8063 13.0435,96.1417 17.3913,97.0875 21.7391,97.4854 26.0870,96.5083 30.4348,94.3250 34.7826,89.9583 39.1304,80.9750 43.4783,71.0187 47.8261,58.6750 52.1739,46.7604 56.5217,40.1208 60.8696,36.1042 65.2174,36.5500 69.5652,43.3208 73.9130,53.1250 78.2609,61.0542 82.6087,70.0208 86.9565,78.5708 91.3043,84.5042 95.6522,86.5104 100.0000,90.3083"/>
+ </svg>
+ <span class="hour" style="left:0.000%">00</span><span class="hour" style="left:17.391%">04</span><span class="hour" style="left:34.783%">08</span><span class="hour" style="left:52.174%">12</span><span class="hour" style="left:69.565%">16</span><span class="hour" style="left:86.957%">20</span><span class="hour" style="left:100.000%">23</span>
+</div>
+</figure>
 <table><caption>Mean rentals per recorded hour, rounded to whole rides</caption>
 <thead>
 <tr><th scope="col">Hour</th><th scope="col">Other days</th><th scope="col">Holidays</th></tr></thead>

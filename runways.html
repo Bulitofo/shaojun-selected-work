@@ -21,7 +21,7 @@
 <h2>Keeping every runway in view</h2>
 <p>I used the SQL RANK function to order runways from longest to shortest within each facility. A runway’s rank is one plus the number of strictly longer runways at that site. Two equal lengths get the same rank.</p>
 <p>The result retained all 23,174 input rows. I checked that every facility started at rank one and compared each result with a separate pandas ranking. Of the 2,822 facilities with multiple runways, 240 had a tie for first place. Keeping those rows lets an analyst see every candidate before considering other requirements such as pavement type.</p>
-<p class="source">I completed the original ranking as my individual analysis for BADM 554, Team 03. This page extends it with a count of ties. The data come from the <a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/">FAA NASR archive</a>, APT_RWY.csv, effective September 3, 2026.</p>
+<p class="source">This was my individual analysis in BADM 554, Team 03. I used ChatGPT to help write and check the original SQL. This page extends it with a count of ties. The data come from the <a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/">FAA NASR archive</a>, APT_RWY.csv, effective September 3, 2026.</p>
 </article>
 </main>
 <footer><span>Shaojun Shen</span><a href="mailto:realshenshaojun@gmail.com">Email</a></footer>
