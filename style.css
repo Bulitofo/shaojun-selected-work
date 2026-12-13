@@ -19,3 +19,54 @@
  table{font-size:.95rem}.tag{font-size:.78rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Reading layout for project notes, data tables and image pairs. */
+.hero img,.pair img{height:auto}
+.hero img{object-fit:contain}
+.pair a{display:block}
+.pair a:hover img,.pair a:focus-visible img{outline:2px solid var(--accent);outline-offset:4px}
+.pair figcaption,.hero figcaption{font-size:.9rem}
+.credit{max-width:60ch;margin:0 0 1.7rem;color:var(--sub)}
+.source{margin-top:2.4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--sub);font-size:.94rem}
+nav [aria-current=page]{text-decoration-thickness:2px}
+nav a,.action,footer a{display:inline-flex;align-items:center;min-height:44px}
+.essay table{background:#fffefa}
+.essay thead{background:#e9efeb}
+.essay th,.essay td{padding:.7rem .85rem}
+.essay thead th:not(:first-child){text-align:right}
+.essay td{white-space:nowrap}
+.essay th:first-child{line-height:1.25}
+.essay tbody td:last-child{font-weight:600;color:var(--accent)}
+.essay caption{font-size:.94rem;color:var(--sub);font-weight:500}
+.essay .intro{color:#214a46}
+a:hover{text-decoration-thickness:2px}
+a[href^=mailto]{overflow-wrap:anywhere}
+@media(max-width:780px){
+ .hero img{max-height:none}
+ .hero,.series{gap:1rem}
+ .hero .intro{margin-bottom:.6rem}
+ .essay h1{font-size:clamp(2.6rem,8vw,3.6rem)}
+ .essay .intro,.hero .intro{font-size:1.12rem}
+ .essay th,.essay td{padding:.68rem .42rem}
+ .essay .source{font-size:.91rem}
+ .pair a img{margin-inline:auto}
+}
+@media(max-width:510px){
+ header{padding:.85rem 0 .5rem;gap:.1rem}
+ .hero{padding:1.9rem 0 2.3rem}
+ .hero h1{font-size:clamp(2.7rem,12vw,3.5rem)}
+ .hero br{display:none}
+ .pair figure{width:100%;margin:0}
+ .pair figcaption{margin-top:.5rem;text-align:center}
+ .series{padding-block:1.7rem}
+ .project p{margin-bottom:.25rem}
+ .essay th,.essay td{padding:.65rem .3rem}
+ table{font-size:.9rem}
+ footer{gap:1rem;flex-wrap:wrap;font-size:.87rem}
+ .essay h2{font-size:1.75rem}
+}
+@media(max-width:360px){
+ .essay th,.essay td{padding:.65rem .22rem}
+ nav{gap:.95rem}
+ table{font-size:.85rem}
+}

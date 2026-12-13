@@ -1,1 +1,32 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>College-town home sales · Shaojun Shen</title><link rel="stylesheet" href="style.css"><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html" aria-label="Shaojun Shen, home">Shaojun Shen</a><nav aria-label="Main"><a href="index.html#analysis">Analysis</a><a href="index.html#photography">Photography</a><a href="about.html">About</a></nav></header><main id="content"><article class="essay"><a href="index.html#analysis">← Analysis</a><p class="tag">35,442 sales across 18 cities</p><h1>College-town home sales</h1><p class="intro">Which city looks most expensive, and what changes when you look at the typical sale?</p><p>Davis had the highest unfiltered median sale price, $889,000. In Athens, the mean price was $491,377. The median was $370,000. A buyer looking at the mean alone would see a price $121,377 above the middle transaction.</p><table><caption>Historical sale prices</caption><thead><tr><th scope="col">Metric</th><th scope="col">Value</th></tr></thead><tbody><tr><th scope="row">Davis · median</th><td>$889,000</td></tr><tr><th scope="row">Athens · mean</th><td>$491,377</td></tr><tr><th scope="row">Athens · median</th><td>$370,000</td></tr></tbody></table><h2>Method and limits</h2><p>The report lets a buyer select campus, price ceiling and bedroom count together. It also compares time on market and distance from campus. The underlying transactions are historical, so this is a comparison of the sample, rather than a current appraisal.</p><a class="action" href="https://bulitofo.github.io/campus-atlas-market-report/">Explore the interactive report ↗</a></article></main><footer><span>Shaojun Shen</span><a href="mailto:realshenshaojun@gmail.com">Email</a></footer></html>
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College-town home sales · Shaojun Shen</title>
+<link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="Shaojun Shen, home">Shaojun Shen</a>
+<nav aria-label="Main"><a href="index.html#analysis">Analysis</a><a href="index.html#photography">Photography</a><a href="about.html">About</a></nav></header>
+<main id="content">
+<article class="essay"><a href="index.html#analysis">← Analysis</a>
+<p class="tag">35,442 sales across 18 cities</p>
+<h1>College-town home sales</h1>
+<p class="intro">Davis, California had the highest median sale price at $889,000. In Athens, Georgia, the choice between a mean and a median mattered much more than a change in the price limits.</p>
+<p>I built Campus Atlas to compare sales near 11 universities. For the city rankings, I grouped transactions by city and state and calculated each average twice. The second pass kept prices from $10,000 through $5 million, inclusive.</p>
+<table><caption>Athens, Georgia · effect of applying the price range</caption>
+<thead>
+<tr><th scope="col">Measure</th><th scope="col">All sales</th><th scope="col">In range</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sales</th><td>2,814</td><td>2,805</td></tr>
+<tr><th scope="row">Mean</th><td>$491,377</td><td>$455,639</td></tr>
+<tr><th scope="row">Median</th><td>$370,000</td><td>$370,000</td></tr>
+<tr><th scope="row">Mean price rank</th><td>9th</td><td>11th</td></tr></tbody>
+</table>
+<h2>What changed the ranking?</h2>
+<p>One sale in Athens was recorded at $81.51 million. Excluding four sales above the ceiling and five below the floor lowered the mean by $35,738. Madison and State College moved ahead of Athens. The median held steady, so I would use it to describe a typical purchase in this sample.</p>
+<p>The report keeps repeated addresses when listing IDs differ. A separate SQLite check compares the original records with the browser results. These historical sales reflect the mix of homes that sold, so they cannot establish what a specific home is worth today.</p>
+<p><a class="action" href="https://bulitofo.github.io/campus-atlas-market-report/">Explore Campus Atlas ↗</a></p>
+<p class="source">I developed this individual project with Codex. The University of Illinois–Deloitte Foundation Center for Business Emerging Technologies collected the <a href="https://github.com/uidfc-business-emerging-technologies/campustown-home-sales-starter/blob/main/docs/data_description_sheet.md">College-town home sales dataset, version 1.0</a> in March 2026.</p>
+</article>
+</main>
+<footer><span>Shaojun Shen</span><a href="mailto:realshenshaojun@gmail.com">Email</a></footer>
+</body>
+</html>

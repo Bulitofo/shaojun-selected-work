@@ -1,1 +1,29 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ranking runways within airports · Shaojun Shen</title><link rel="stylesheet" href="style.css"><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html" aria-label="Shaojun Shen, home">Shaojun Shen</a><nav aria-label="Main"><a href="index.html#analysis">Analysis</a><a href="index.html#photography">Photography</a><a href="about.html">About</a></nav></header><main id="content"><article class="essay"><a href="index.html#analysis">← Analysis</a><p class="tag">23,174 runway records</p><h1>Ranking runways within airports</h1><p class="intro">Which runway is longest at a facility, and how can we keep the other runways in view?</p><p>At FAA site 00108., runway 01/19 measures 2,002 ft. Runway 07/25 measures 1,104 ft. Ranking within each site puts those two records first and second at that facility. A ranking over the entire national file would answer a different question.</p><table><caption>Two records from one facility</caption><thead><tr><th scope="col">Facility 00108.</th><th scope="col">Length and rank</th></tr></thead><tbody><tr><th scope="row">Runway 01/19</th><td>2,002 ft · 1</td></tr><tr><th scope="row">Runway 07/25</th><td>1,104 ft · 2</td></tr></tbody></table><h2>Method and limits</h2><p>I partitioned the data by facility and ordered runways by length within each partition. The result retained all 23,174 input rows. I cross-checked the calculated ranks against an independent pandas calculation. The FAA snapshot describes physical infrastructure. Runway length alone cannot establish a cause of flight cancellations.</p><a class="action" href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/">FAA source and release notes ↗</a></article></main><footer><span>Shaojun Shen</span><a href="mailto:realshenshaojun@gmail.com">Email</a></footer></html>
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranking runways within airports · Shaojun Shen</title>
+<link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="Shaojun Shen, home">Shaojun Shen</a>
+<nav aria-label="Main"><a href="index.html#analysis">Analysis</a><a href="index.html#photography">Photography</a><a href="about.html">About</a></nav></header>
+<main id="content">
+<article class="essay"><a href="index.html#analysis">← Analysis</a>
+<p class="tag">23,174 runway records</p>
+<h1>Ranking runways within airports</h1>
+<p class="intro">At 240 facilities, more than one runway shares the greatest recorded length. A report that keeps only one winner per facility would lose those ties.</p>
+<p>I ranked the runways at each of 19,410 facilities in a Federal Aviation Administration file. At AL03 in Akron, Alabama, the longer of two runways measures 2,002 feet. The second is 898 feet shorter.</p>
+<table><caption>AL03 · runway lengths within one facility</caption>
+<thead>
+<tr><th scope="col">Runway</th><th scope="col">Length</th><th scope="col">Rank</th></tr></thead>
+<tbody>
+<tr><th scope="row">01/19</th><td>2,002 ft</td><td>1</td></tr>
+<tr><th scope="row">07/25</th><td>1,104 ft</td><td>2</td></tr></tbody>
+</table>
+<h2>Keeping every runway in view</h2>
+<p>I used the SQL RANK function to order runways from longest to shortest within each facility. A runway’s rank is one plus the number of strictly longer runways at that site. Two equal lengths get the same rank.</p>
+<p>The result retained all 23,174 input rows. I checked that every facility started at rank one and compared each result with a separate pandas ranking. Of the 2,822 facilities with multiple runways, 240 had a tie for first place. Keeping those rows lets an analyst see every candidate before considering other requirements such as pavement type.</p>
+<p class="source">I completed the original ranking as my individual analysis for BADM 554, Team 03. This page extends it with a count of ties. The data come from the <a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/">FAA NASR archive</a>, APT_RWY.csv, effective September 3, 2026.</p>
+</article>
+</main>
+<footer><span>Shaojun Shen</span><a href="mailto:realshenshaojun@gmail.com">Email</a></footer>
+</body>
+</html>
